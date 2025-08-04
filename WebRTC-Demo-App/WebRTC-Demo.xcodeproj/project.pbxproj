@@ -8,9 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		2F0D643D26FC644100CB9A47 /* WebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = 2F0D643C26FC644100CB9A47 /* WebRTC */; };
-		2F2E228828E81A080026A8B5 /* Starscream in Frameworks */ = {isa = PBXBuildFile; productRef = 2F2E228728E81A080026A8B5 /* Starscream */; };
-		2F7EBC3622DCC6430015B46E /* WebSocketProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F7EBC3522DCC6430015B46E /* WebSocketProvider.swift */; };
-		2F7EBC3822DCCB4E0015B46E /* StarscreamProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F7EBC3722DCCB4E0015B46E /* StarscreamProvider.swift */; };
 		2F7EBC3A22DCCE240015B46E /* NativeWebSocket.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F7EBC3922DCCE240015B46E /* NativeWebSocket.swift */; };
 		583DBFFD2E4113EE0006B4D3 /* webRTS.html in Resources */ = {isa = PBXBuildFile; fileRef = 583DBFFC2E4113EE0006B4D3 /* webRTS.html */; };
 		583DC0002E4114370006B4D3 /* Swifter in Frameworks */ = {isa = PBXBuildFile; productRef = 583DBFFF2E4114370006B4D3 /* Swifter */; };
@@ -35,8 +32,6 @@
 
 /* Begin PBXFileReference section */
 		2F58B5FE2BD5A4C700A8F001 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		2F7EBC3522DCC6430015B46E /* WebSocketProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketProvider.swift; sourceTree = "<group>"; };
-		2F7EBC3722DCCB4E0015B46E /* StarscreamProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarscreamProvider.swift; sourceTree = "<group>"; };
 		2F7EBC3922DCCE240015B46E /* NativeWebSocket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeWebSocket.swift; sourceTree = "<group>"; };
 		583DBFFC2E4113EE0006B4D3 /* webRTS.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = webRTS.html; sourceTree = "<group>"; };
 		583DC0012E4114450006B4D3 /* LocalWebServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalWebServer.swift; sourceTree = "<group>"; };
@@ -67,23 +62,12 @@
 			files = (
 				583DC0002E4114370006B4D3 /* Swifter in Frameworks */,
 				2F0D643D26FC644100CB9A47 /* WebRTC in Frameworks */,
-				2F2E228828E81A080026A8B5 /* Starscream in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		2F7EBC3422DCC6300015B46E /* WebSocketProvider */ = {
-			isa = PBXGroup;
-			children = (
-				2F7EBC3522DCC6430015B46E /* WebSocketProvider.swift */,
-				2F7EBC3722DCCB4E0015B46E /* StarscreamProvider.swift */,
-				2F7EBC3922DCCE240015B46E /* NativeWebSocket.swift */,
-			);
-			path = WebSocketProvider;
-			sourceTree = "<group>";
-		};
 		583DBFFB2E4113E20006B4D3 /* WebAssets */ = {
 			isa = PBXGroup;
 			children = (
@@ -192,7 +176,7 @@
 		798FBA452200F519009F525E /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				2F7EBC3422DCC6300015B46E /* WebSocketProvider */,
+				2F7EBC3922DCCE240015B46E /* NativeWebSocket.swift */,
 				79177C9820B0DF2700BCD399 /* SignalingClient.swift */,
 				79177C9620B0DE7A00BCD399 /* WebRTCClient.swift */,
 				795A4A29221E0FB100F8BB03 /* Message.swift */,
@@ -218,7 +202,6 @@
 			name = "WebRTC-Demo";
 			packageProductDependencies = (
 				2F0D643C26FC644100CB9A47 /* WebRTC */,
-				2F2E228728E81A080026A8B5 /* Starscream */,
 				583DBFFF2E4114370006B4D3 /* Swifter */,
 			);
 			productName = WebRTC;
@@ -253,7 +236,6 @@
 			mainGroup = 79262EDA20B0D6F500D576C1;
 			packageReferences = (
 				2F0D643B26FC644100CB9A47 /* XCRemoteSwiftPackageReference "WebRTC" */,
-				2F2E228628E81A080026A8B5 /* XCRemoteSwiftPackageReference "Starscream" */,
 				583DBFFE2E4114370006B4D3 /* XCRemoteSwiftPackageReference "swifter" */,
 			);
 			productRefGroup = 79262EE420B0D6F600D576C1 /* Products */;
@@ -297,9 +279,7 @@
 				795A4A2A221E0FB100F8BB03 /* Message.swift in Sources */,
 				583DC0052E41168A0006B4D3 /* WebSocketServer.swift in Sources */,
 				795A4A28221E0A1B00F8BB03 /* IceCandidate.swift in Sources */,
-				2F7EBC3622DCC6430015B46E /* WebSocketProvider.swift in Sources */,
 				79177C9720B0DE7A00BCD399 /* WebRTCClient.swift in Sources */,
-				2F7EBC3822DCCB4E0015B46E /* StarscreamProvider.swift in Sources */,
 				2F7EBC3A22DCCE240015B46E /* NativeWebSocket.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -502,14 +482,6 @@
 				minimumVersion = 137.0.0;
 			};
 		};
-		2F2E228628E81A080026A8B5 /* XCRemoteSwiftPackageReference "Starscream" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/daltoniam/Starscream.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 4.0.0;
-			};
-		};
 		583DBFFE2E4114370006B4D3 /* XCRemoteSwiftPackageReference "swifter" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/httpswift/swifter.git";
@@ -525,11 +497,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 2F0D643B26FC644100CB9A47 /* XCRemoteSwiftPackageReference "WebRTC" */;
 			productName = WebRTC;
-		};
-		2F2E228728E81A080026A8B5 /* Starscream */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 2F2E228628E81A080026A8B5 /* XCRemoteSwiftPackageReference "Starscream" */;
-			productName = Starscream;
 		};
 		583DBFFF2E4114370006B4D3 /* Swifter */ = {
 			isa = XCSwiftPackageProductDependency;
