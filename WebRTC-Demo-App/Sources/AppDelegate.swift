@@ -20,6 +20,17 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         window.rootViewController = self.buildMainViewController()
         window.makeKeyAndVisible()
         self.window = window
+        
+        let webServer = LocalWebServer()
+        webServer.start()
+        
+        do {
+            let server = try WebSocketServer()
+            server.start()
+        } catch {
+            print("Can't start websocket server: \(error)")
+        }
+        
         return true
     }
     

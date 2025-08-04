@@ -1,5 +1,5 @@
 {
-  "originHash" : "1d23430878d9b5effb86fb818b19d2c0b9b5ad0c42acdd2eeb4314fd1f3be72f",
+  "originHash" : "18536fadf5ad32cb78b083432014f9ba4cdc97d0756c24044b3b58347dfc2ce5",
   "pins" : [
     {
       "identity" : "starscream",
@@ -8,6 +8,15 @@
       "state" : {
         "revision" : "df8d82047f6654d8e4b655d1b1525c64e1059d21",
         "version" : "4.0.4"
+      }
+    },
+    {
+      "identity" : "swifter",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/httpswift/swifter.git",
+      "state" : {
+        "revision" : "9483a5d459b45c3ffd059f7b55f9638e268632fd",
+        "version" : "1.5.0"
       }
     },
     {

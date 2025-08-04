@@ -12,7 +12,7 @@ import Network
 final class WebSocketServer {
     
     private let queue = DispatchQueue.global()
-    private let port: NWEndpoint.Port = 8080
+    private let port: NWEndpoint.Port = 8088
     private let listener: NWListener
     private var connectedClients = Set<WebSocketClient>()
     
