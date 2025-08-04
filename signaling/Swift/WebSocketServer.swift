@@ -12,7 +12,7 @@ import Network
 final class WebSocketServer {
     
     private let queue = DispatchQueue.global()
-    private let port: NWEndpoint.Port = 8080
+    private let port: NWEndpoint.Port = 8088
     private let listener: NWListener
     private var connectedClients = Set<WebSocketClient>()
     
@@ -73,10 +73,21 @@ final class WebSocketServer {
     
     private func broadcast(data: Data, to clients: Set<WebSocketClient>) {
         clients.forEach {
-            let metadata = NWProtocolWebSocket.Metadata(opcode: .binary)
+//            let metadata = NWProtocolWebSocket.Metadata(opcode: .binary)
+//            let context = NWConnection.ContentContext(identifier: "context", metadata: [metadata])
+//
+//            $0.connection.send(content: data,
+//                               contentContext: context,
+//                               isComplete: true,
+//                               completion: .contentProcessed({ _ in }))
+            
+            let string = String(data: data, encoding: .utf8)
+            let content = string?.data(using: .utf8)
+
+            let metadata = NWProtocolWebSocket.Metadata(opcode: .text)
             let context = NWConnection.ContentContext(identifier: "context", metadata: [metadata])
 
-            $0.connection.send(content: data,
+            $0.connection.send(content: content,
                                contentContext: context,
                                isComplete: true,
                                completion: .contentProcessed({ _ in }))

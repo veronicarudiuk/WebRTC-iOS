@@ -28,8 +28,16 @@ class NativeWebSocket: NSObject, WebSocketProvider {
         self.readMessage()
     }
 
-    func send(data: Data) {
-        self.socket?.send(.data(data)) { _ in }
+//    func send(data: Data) {
+//        self.socket?.send(.data(data)) { _ in }
+//    }
+    
+    func send(data: Data) { //(исправление ошибки с Blob)
+        if let string = String(data: data, encoding: .utf8) {
+            self.socket?.send(.string(string)) { _ in }
+        } else {
+            print("❌ Failed to convert Data to String before sending via WebSocket")
+        }
     }
     
     private func readMessage() {
